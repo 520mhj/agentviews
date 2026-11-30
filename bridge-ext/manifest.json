@@ -2,7 +2,13 @@
   "manifest_version": 3,
   "name": "AgentViews CDP Bridge",
   "version": "2.0.0",
-  "description": "Authenticated loopback CDP transport for the locally installed AgentViews runtime.",
+  "description": "连接 AgentViews 与日常浏览器，通过本机配对认证提供浏览器调试通道，复用现有登录态与代理。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
   "permissions": [
     "debugger",
     "tabs",
@@ -18,7 +24,11 @@
   },
   "action": {
     "default_popup": "popup.html",
-    "default_title": "AgentViews CDP Bridge"
+    "default_title": "AgentViews 浏览器连接桥",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png"
+    }
   },
   "minimum_chrome_version": "125"
 }

@@ -2,17 +2,34 @@
   <img src="assets/icon.svg" width="112" height="112" alt="AgentViews — 浏览器语义视图" />
 </p>
 
-# AgentViews · avs
+<h1 align="center">AgentViews · avs</h1>
 
-**让 Agent 用「理解」的方式操作浏览器，而不是用「看」的方式猜坐标。**
+<p align="center">
+  <strong>让 Agent 用「理解」的方式操作浏览器，而不是用「看」的方式猜坐标。</strong><br>
+  将网页编译成可执行的语义视图：按名字操作、用断言验证、输出结构化数据。<br>
+  复用日常浏览器的登录态与代理，支持后台操作和持续只读监听。
+</p>
 
-把网页编译成一份可执行的语义视图：**读节点、按名字操作、用断言验证、直接产出结构化数据。**
+<p align="center">
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-475569?style=flat-square" alt="平台：Windows、macOS、Linux" />
+  <img src="https://img.shields.io/badge/Node.js-%3E%3D22-3776AB?style=flat-square" alt="Node.js 22 及以上" />
+  <img src="https://img.shields.io/badge/interface-CLI%20%2B%20Skill%20%2B%20MCP-0F766E?style=flat-square" alt="接入：CLI、Skill、MCP" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-475569?style=flat-square" alt="开源协议：Apache-2.0" /></a>
+</p>
 
-默认不截图、不猜坐标、不写站点适配器，直接跑在你日常那个已经登录好、配好代理的浏览器里。
+<p align="center">
+  <a href="#快速开始">快速开始</a> ·
+  <a href="#核心能力">核心能力</a> ·
+  <a href="#持续监听与会话恢复">持续监听</a> ·
+  <a href="#agent-接入">Agent 接入</a> ·
+  <a href="#文档">文档</a> ·
+  <a href="#社区与致谢">社区与致谢</a> ·
+  <a href="https://github.com/520mhj/agentviews/issues">问题反馈</a>
+</p>
 
-AVS 是浏览器工具，不是另一个 Agent。**任务怎么规划、页面怎么理解、结果如何验收，由使用它的 Agent 决定。** AVS 提供观察、定位、执行、验证和恢复能力；未知页面不会被硬编码为某个固定流程。
+**AgentViews（avs）是面向 Agent 的浏览器语义交互工具，不是另一个 Agent。** 默认不截图、不猜坐标、不写站点适配器，直接跑在你日常那个已经登录好、配好代理的浏览器里。
 
-[快速开始](#快速开始) · [核心能力](#核心能力) · [持续监听](#持续监听与会话恢复) · [Agent 接入](#agent-接入) · [操作确认](#操作确认) · [文档](#文档)
+**任务怎么规划、页面怎么理解、结果如何验收，由使用它的 Agent 决定。** AVS 提供观察、定位、执行、验证和恢复能力；未知页面不会被硬编码为某个固定流程。重要操作的用户确认规则见[操作确认](#操作确认)。
 
 ## 核心能力
 
@@ -180,4 +197,14 @@ node --test --test-concurrency=1 tests/*.test.mjs
 
 源码按 `src/browser`、`src/policy`、`src/core`、`src/transport`、`src/platform`、`src/setup`、`src/cli`、`src/mcp` 分层；内部资源定位基于模块路径，仓库可放在任意目录。
 
-[MIT License](LICENSE)
+## 社区与致谢
+
+感谢 [LINUX DO](https://linux.do/) 社区提供开放、友善的技术交流平台。
+
+欢迎在社区交流使用体验，也欢迎通过 [GitHub Issues](https://github.com/520mhj/agentviews/issues) 反馈问题、提出功能建议。报告问题时，请附上操作系统、浏览器和 Agent 类型、复现步骤、预期与实际结果；日志和截图请先移除配对凭据、登录信息及私人页面内容。
+
+## 开源协议
+
+本项目基于 [Apache License 2.0](LICENSE) 开源，允许使用、修改、分发及商业使用，并提供协议范围内的贡献者专利授权。
+
+分发时须附带许可文本、保留适用的版权与归属声明，并按协议标明修改；归属信息见 [NOTICE](NOTICE)。协议不授予商标使用权，专利授权范围及终止条件以许可文本为准。

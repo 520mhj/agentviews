@@ -1,6 +1,6 @@
 ---
 name: agentviews
-description: "Operate browser pages with AgentViews (avs): semantic discovery, named actions, fresh assertions, structured reading, background and explicit current-tab tasks, persistent observation and session recovery. Use for browser tasks or AVS initialization. Important actions default to a user choice: scoped one-time Agent execution, personal operation or cancellation."
+description: "使用 AgentViews（avs）操作浏览器：读取语义视图、按名称执行操作、用新鲜断言验证结果，支持结构化采集、文件上传、后台操作、用户指定的当前标签页、持续只读监听和会话恢复。适用于网页浏览、搜索、表单交互及 AVS 安装初始化。重要操作默认等待用户选择：明确授权后单次执行、用户亲自操作或取消。"
 ---
 
 # AgentViews
